@@ -1,0 +1,4 @@
+numpy
+opencv-python-headless
+# optional: only needed for --fill lama (see scripts/download_lama.py)
+onnxruntime
